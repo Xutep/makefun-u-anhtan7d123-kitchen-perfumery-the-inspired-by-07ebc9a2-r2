@@ -15,6 +15,6 @@ No network, randomness, environment secrets, or third-party packages are used; e
 
 Bounty: https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2
 
-![make.fun competition](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2.svg)
-![make.fun rank](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/Xutep/makefun-u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2-r2/rank.svg)
-![make.fun reward](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/Xutep/makefun-u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2-r2/reward.svg)
+[![make.fun competition](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2)
+[![make.fun rank](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/Xutep/makefun-u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2-r2/rank.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/leaderboard)
+[![make.fun reward](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/Xutep/makefun-u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2-r2/reward.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2)
